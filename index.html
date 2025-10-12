@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siwat | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <div class="background"></div>
+  <header>
+    <h1>👋 สวัสดีครับ ผมชื่อ <span class="highlight">ศิวัตน์ (Siwat)</span></h1>
+    <p>นักศึกษา ITI @ KMUTNB | ชื่นชอบเทคโนโลยีและการเขียนโปรแกรม</p>
+    <a href="#projects" class="btn">ดูผลงานของผม</a>
+  </header>
+
+  <section id="about">
+    <h2>เกี่ยวกับฉัน</h2>
+    <p>
+      ผมหลงใหลในการสร้างเว็บไซต์และระบบอัตโนมัติ
+      ตอนนี้กำลังเรียนรู้เพิ่มเติมเกี่ยวกับ <b>Network, Security และ AI</b>  
+      เพื่อก้าวสู่การเป็น Developer ที่สร้างสรรค์และเข้าใจเทคโนโลยีลึกซึ้ง
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>🌟 ผลงานของฉัน</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Dental Clinic System</h3>
+        <p>ระบบบริหารจัดการคลินิกทันตกรรม (C++)</p>
+      </div>
+      <div class="card">
+        <h3>MT5 AI Bot</h3>
+        <p>บอทเทรดทองคำอัตโนมัติ ใช้ Python และ Machine Learning</p>
+      </div>
+      <div class="card">
+        <h3>My Portfolio Website</h3>
+        <p>เว็บไซต์ส่วนตัวนี้ ใช้ HTML + CSS + Axios</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="api-demo">
+    <h2>💬 คำคมประจำวัน (ใช้ Axios)</h2>
+    <button id="getQuoteBtn" class="btn">โหลดคำคม</button>
+    <p id="quoteText">กดปุ่มเพื่อดูคำคมวันนี้</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Siwat | Designed with ❤️ using HTML + CSS + Axios</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
